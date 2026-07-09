@@ -8,5 +8,8 @@ int main()
 
     //Display "Masukkan Panjang : "
     cout << "Masukkan Panjang : ";
-
+    //Accept nPanjang
+    cin >> Panjang;
+    //Display "Masukkan Lebar : "
+    cout << "Masukkan Lebar : ";
 }
